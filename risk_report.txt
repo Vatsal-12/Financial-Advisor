@@ -1,0 +1,135 @@
+Sector: Pharmaceuticals
+ Minimum-Risk Portfolio:
+  Return:      0.1890
+  Volatility:  0.0121
+  Sharpe Ratio:14.8409
+  Weights:     {"DRREDDY.NS": 0.073, "CIPLA.NS": 0.2499, "LUPIN.NS": 0.2914, "SUNPHARMA.NS": 0.0443, "AUROPHARMA.NS": 0.3414}
+
+ Optimum-Risk Portfolio (Max Sharpe):
+  Return:      0.2726
+  Volatility:  0.0135
+  Sharpe Ratio:19.3979
+  Weights:     {"DRREDDY.NS": 0.0387, "CIPLA.NS": 0.0903, "LUPIN.NS": 0.0107, "SUNPHARMA.NS": 0.1677, "AUROPHARMA.NS": 0.6927}
+
+====================================================================================================
+
+Sector: Infrastructure
+ Minimum-Risk Portfolio:
+  Return:      0.3691
+  Volatility:  0.0155
+  Sharpe Ratio:23.1642
+  Weights:     {"ONGC.NS": 0.0062, "BHEL.NS": 0.2334, "NTPC.NS": 0.2671, "POWERGRID.NS": 0.4083, "RECLTD.NS": 0.085}
+
+ Optimum-Risk Portfolio (Max Sharpe):
+  Return:      0.4156
+  Volatility:  0.0165
+  Sharpe Ratio:24.5861
+  Weights:     {"ONGC.NS": 0.0961, "BHEL.NS": 0.2605, "NTPC.NS": 0.1502, "POWERGRID.NS": 0.2283, "RECLTD.NS": 0.2648}
+
+====================================================================================================
+
+Sector: Real estate
+ Minimum-Risk Portfolio:
+  Return:      0.3920
+  Volatility:  0.0203
+  Sharpe Ratio:18.8626
+  Weights:     {"DLF.NS": 0.1061, "PRESTIGE.NS": 0.3996, "GodrejProp.NS": 0.1943, "ANANTRAJ.NS": 0.1849, "SOBHA.NS": 0.1151}
+
+ Optimum-Risk Portfolio (Max Sharpe):
+  Return:      0.6339
+  Volatility:  0.0250
+  Sharpe Ratio:24.9484
+  Weights:     {"DLF.NS": 0.4918, "PRESTIGE.NS": 0.0576, "GodrejProp.NS": 0.0089, "ANANTRAJ.NS": 0.3097, "SOBHA.NS": 0.1321}
+
+====================================================================================================
+
+Sector: Media
+ Minimum-Risk Portfolio:
+  Return:      0.0623
+  Volatility:  0.0184
+  Sharpe Ratio:2.8438
+  Weights:     {"ZEEL.NS": 0.245, "SUNTV.NS": 0.0656, "NETWORK18.NS": 0.0481, "HATHWAY.NS": 0.52, "HTMEDIA.NS": 0.1212}
+
+ Optimum-Risk Portfolio (Max Sharpe):
+  Return:      0.1681
+  Volatility:  0.0220
+  Sharpe Ratio:7.1892
+  Weights:     {"ZEEL.NS": 0.0178, "SUNTV.NS": 0.1502, "NETWORK18.NS": 0.3838, "HATHWAY.NS": 0.4388, "HTMEDIA.NS": 0.0093}
+
+====================================================================================================
+
+Sector: Public Sector Banks
+ Minimum-Risk Portfolio:
+  Return:      0.4177
+  Volatility:  0.0219
+  Sharpe Ratio:18.6406
+  Weights:     {"INDIANB.NS": 0.3394, "UNIONBANK.NS": 0.2286, "PNB.NS": 0.2571, "CANBK.NS": 0.151, "UCOBANK.NS": 0.0239}
+
+ Optimum-Risk Portfolio (Max Sharpe):
+  Return:      0.5079
+  Volatility:  0.0239
+  Sharpe Ratio:20.8557
+  Weights:     {"INDIANB.NS": 0.2849, "UNIONBANK.NS": 0.6439, "PNB.NS": 0.0161, "CANBK.NS": 0.0271, "UCOBANK.NS": 0.028}
+
+====================================================================================================
+
+Sector: Private Sector Banks
+ Minimum-Risk Portfolio:
+  Return:      0.1251
+  Volatility:  0.0123
+  Sharpe Ratio:9.3250
+  Weights:     {"HDFCBANK.NS": 0.1296, "ICICIBANK.NS": 0.3157, "AXISBANK.NS": 0.1501, "KOTAKBANK.NS": 0.0538, "IDFCFIRSTB.NS": 0.3509}
+
+ Optimum-Risk Portfolio (Max Sharpe):
+  Return:      0.2327
+  Volatility:  0.0140
+  Sharpe Ratio:15.9610
+  Weights:     {"HDFCBANK.NS": 0.0767, "ICICIBANK.NS": 0.0738, "AXISBANK.NS": 0.6332, "KOTAKBANK.NS": 0.1785, "IDFCFIRSTB.NS": 0.0378}
+
+====================================================================================================
+
+Sector: Large-Cap
+ Minimum-Risk Portfolio:
+  Return:      0.1176
+  Volatility:  0.0096
+  Sharpe Ratio:11.2504
+  Weights:     {"TCS.NS": 0.2911, "RELIANCE.NS": 0.0785, "ITC.NS": 0.2542, "INFY.NS": 0.1834, "HINDUNILVR.NS": 0.1928}
+
+ Optimum-Risk Portfolio (Max Sharpe):
+  Return:      0.1952
+  Volatility:  0.0116
+  Sharpe Ratio:15.9438
+  Weights:     {"TCS.NS": 0.0284, "RELIANCE.NS": 0.0986, "ITC.NS": 0.6986, "INFY.NS": 0.0906, "HINDUNILVR.NS": 0.0837}
+
+====================================================================================================
+
+Sector: Mid-Cap
+ Minimum-Risk Portfolio:
+  Return:      0.1823
+  Volatility:  0.0129
+  Sharpe Ratio:13.3617
+  Weights:     {"MOTHERSON.NS": 0.226, "MAXHEALTH.NS": 0.3553, "BALKRISIND.NS": 0.2785, "JSWSTEEL.NS": 0.1194, "BATAINDIA.NS": 0.0208}
+
+ Optimum-Risk Portfolio (Max Sharpe):
+  Return:      0.4220
+  Volatility:  0.0173
+  Sharpe Ratio:23.8487
+  Weights:     {"MOTHERSON.NS": 0.0476, "MAXHEALTH.NS": 0.0304, "BALKRISIND.NS": 0.3779, "JSWSTEEL.NS": 0.542, "BATAINDIA.NS": 0.0021}
+
+====================================================================================================
+
+Sector: Small-Cap
+ Minimum-Risk Portfolio:
+  Return:      0.3589
+  Volatility:  0.0155
+  Sharpe Ratio:22.5469
+  Weights:     {"KEI.NS": 0.1222, "TRENT.NS": 0.2386, "LAOPALA.NS": 0.126, "HINDZINC.NS": 0.2165, "ENGINERSIN.NS": 0.2967}
+
+ Optimum-Risk Portfolio (Max Sharpe):
+  Return:      0.4676
+  Volatility:  0.0168
+  Sharpe Ratio:27.1761
+  Weights:     {"KEI.NS": 0.1254, "TRENT.NS": 0.1971, "LAOPALA.NS": 0.2699, "HINDZINC.NS": 0.001, "ENGINERSIN.NS": 0.4066}
+
+====================================================================================================
+
